@@ -1,0 +1,46 @@
+# Segredos
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Backend (Maven / Java)
+**/target/
+.mvn/wrapper/maven-wrapper.jar
+HELP.md
+*.class
+*.jar
+*.war
+hs_err_pid*
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated
+.springBeans
+.sts4-cache
+nbproject/private/
+.nb-gradle/
+
+# Node
+node_modules/
+
+# Sistema / logs
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Ferramentas locais (extensões do VS Code / Copilot)
+.github/modernize/
+
+# Rascunhos de credenciais
+env-pronto.txt
+*.pem
